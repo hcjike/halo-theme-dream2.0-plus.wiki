@@ -1,0 +1,1 @@
+https://www.sw0.top/docs/halo-theme-dream2.0
